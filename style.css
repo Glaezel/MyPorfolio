@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* NAV */
+.rows { display: grid; }
+
+.nav {
+    background: #201f1f;
+    color: #fff;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+.nav p { font-size: 25px; }
+
+/* HERO */
+.first-page {
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: url('images/backg.jpg') no-repeat center/cover;
+}
+
+.text-box {
+    margin-left: 150px;
+    max-width: 700px;
+}
+.text-box h1 { font-size: 50px; margin-bottom: 20px; }
+.text-box p { font-size: 18px; line-height: 1.3; }
+
+.image-box img {
+    width: 350px;
+    border-radius: 50%;
+    margin-right: 170px;
+    object-fit: cover;
+}
+
+.contact-accounts img {
+    width: 40px;
+    margin: 20px 5px 0 0;
+}
+
+/* SECTIONS */
+.border1, .border3, .portfolio-end {
+    padding: 70px 100px;
+    background: #201f1f;
+    color: white;
+    text-align: center;
+}
+.border2, .border4 {
+    padding: 70px 100px;
+    background: white;
+    text-align: center;
+}
+
+.educ-title h1, .skills-title h1, .experiences-title h1, .certi-title {
+    font-size: 50px;
+}
+
+/* EDUC */
+.schools {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
+.mseuf-pic { width: 200px; }
+
+.first-school, .sec-school {
+    display: flex;
+    gap: 20px;
+    text-align: left;
+}
+
+.educ-info, .educ-info2 { width: 300px; }
+
+.bscs, .shs { font-size: 25px; margin: 20px 0 0 20px; }
+.year { font-size: 20px; margin: 10px 0 0 20px; }
+
+/* SKILLS */
+.skills-section { text-align: center; margin-top: 100px; }
+.skills-title { font-size: 50px; font-weight: bold; }
+
+.underline {
+    width: 120px;
+    height: 3px;
+    background: black;
+    margin: 8px auto 40px;
+}
+
+.skills-row {
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-bottom: 30px;
+}
+
+.skill-item img { width: 130px; height: 130px; }
+.skill-item p {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* SOFT SKILLS */
+.border-softskills {
+    background: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.soft-title h2 { font-size: 50px; font-weight: bold; }
+
+.soft-bar {
+    width: 120px;
+    height: 5px;
+    background: #141414;
+    margin: 10px auto 50px;
+    border-radius: 5px;
+}
+
+.soft-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.soft-icon {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+.soft-icon:hover { transform: scale(1.12); }
+.soft-name { font-size: 20px; font-weight: 600; }
+
+/* EXPERIENCE + CERTIFICATES */
+.exp-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.exp-card, .cert-card {
+    width: 900px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.exp-card {
+    background: #313030;
+    color: white;
+}
+
+.exp-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.cert-card {
+    background: #e1e1e1;
+    color: black;
+    height: 450px;
+    margin-left: 200px;
+}
+
+/* IMAGES */
+.exp-image, .cert-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* TITLES TEXT */
+.exp-title a {
+    color: #f4f4f4;
+    font-size: 32px;
+    font-weight: bold;
+}
+.exp-title a:hover { text-decoration: underline; }
+
+.exp-text {
+    font-size: 19px;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* CONTACT ICONS */
+.contact-icon:hover img {
+    transform: scale(1.18);
+    filter: drop-shadow(0 0 8px rgba(255,255,255,0.75));
+    cursor: pointer;
+}
